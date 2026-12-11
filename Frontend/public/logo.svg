@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title description">
+  <title id="title">Somnath salon and spa logo</title>
+  <desc id="description">Gold S monogram over crossed hairdressing scissors in a dark circular badge</desc>
+  <defs>
+    <clipPath id="badgeClip">
+      <circle cx="256" cy="256" r="194"/>
+    </clipPath>
+  </defs>
+
+  <circle cx="256" cy="256" r="232" fill="#171515"/>
+  <circle cx="256" cy="256" r="194" fill="#171515" stroke="#C8A75A" stroke-width="10"/>
+
+  <!-- Hairdressing scissors behind the monogram -->
+  <g clip-path="url(#badgeClip)" fill="none" stroke="#C8A75A" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="8" opacity=".9">
+      <circle cx="174" cy="344" r="41"/>
+      <circle cx="338" cy="344" r="41"/>
+      <path d="M204 319 L296 255 L365 176"/>
+      <path d="M308 319 L216 255 L147 176"/>
+    </g>
+    <g stroke-width="5" opacity=".82">
+      <path d="M147 176 L230 250"/>
+      <path d="M365 176 L282 250"/>
+      <path d="M208 314 L256 270 L304 314"/>
+    </g>
+    <circle cx="256" cy="270" r="12" fill="#171515" stroke-width="7"/>
+  </g>
+
+  <!-- Single raised serif monogram -->
+  <text x="256" y="274" fill="#F1DCA1" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif" font-size="168"
+        font-weight="700" stroke="#171515" stroke-width="12"
+        paint-order="stroke">S</text>
+  <text x="256" y="274" fill="#F1DCA1" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif" font-size="168"
+        font-weight="700" stroke="#C8A75A" stroke-width="3"
+        paint-order="stroke">S</text>
+</svg>

@@ -1,0 +1,186 @@
+{
+  "project_name": "SOMNATH SALON & SPA",
+  "tagline": "WHERE STYLE MEETS EXCELLENCE",
+  "theme": {
+    "mode": "dark",
+    "emotional_archetype": "LUXURY (Archetype 5) - Expensive, moody, gold-leaf glow, quiet prestige, bespoke grooming & holistic spa sanctuary",
+    "colors": {
+      "bg_primary": "#080808",
+      "bg_secondary": "#121212",
+      "bg_card": "rgba(255, 255, 255, 0.04)",
+      "bg_card_hover": "rgba(255, 255, 255, 0.07)",
+      "text_primary": "#F5F1E8",
+      "text_secondary": "#A5A5A5",
+      "text_muted": "#6E6E6E",
+      "accent_gold": "#C6A46B",
+      "accent_gold_bright": "#DFBA7F",
+      "accent_gold_dark": "#8C6F3D",
+      "border_gold": "rgba(198, 164, 107, 0.25)",
+      "border_gold_hover": "rgba(198, 164, 107, 0.60)",
+      "border_subtle": "rgba(255, 255, 255, 0.08)",
+      "glow_ambient": "rgba(198, 164, 107, 0.12)",
+      "overlay_scrim": "rgba(8, 8, 8, 0.82)"
+    },
+    "gradients": {
+      "gold_metallic": "linear-gradient(135deg, #ECC88E 0%, #C6A46B 45%, #8C6F3D 80%, #C6A46B 100%)",
+      "gold_shimmer": "linear-gradient(90deg, transparent 0%, rgba(198,164,107,0.3) 50%, transparent 100%)",
+      "dark_surface": "linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%)",
+      "ambient_spotlight": "radial-gradient(circle at 50% 30%, rgba(198, 164, 107, 0.15) 0%, rgba(8, 8, 8, 0) 70%)"
+    }
+  },
+  "typography": {
+    "font_family_display": "'Cormorant Garamond', Georgia, serif",
+    "font_family_sans": "'Jost', 'Inter', -apple-system, sans-serif",
+    "google_fonts_url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Jost:wght@300;400;500;600;700&display=swap",
+    "scale": {
+      "h1_hero": "text-4xl sm:text-5xl lg:text-6xl font-light tracking-tight uppercase",
+      "h2_section": "text-2xl sm:text-3xl lg:text-4xl font-normal tracking-tight",
+      "h3_card": "text-xl sm:text-2xl font-light",
+      "overline": "text-xs font-medium tracking-[0.25em] uppercase text-[#C6A46B]",
+      "body": "text-base font-light text-[#A5A5A5] leading-relaxed",
+      "body_sm": "text-sm font-light text-[#A5A5A5]"
+    }
+  },
+  "components_and_features": {
+    "intro_overlay": {
+      "name": "CinematicIntro",
+      "description": "Full-screen cinematic intro overlay prior to main entrance. Can be replayed or skipped anytime.",
+      "visuals": [
+        "Pure #080808 stage with canvas-driven floating gold stardust particles",
+        "Radial ambient breathing gold aura (#C6A46B with 15% opacity)",
+        "Sliced horizontal text-mask reveal of 'SOMNATH' in metallic gold Cormorant Garamond serif with luminous shimmer",
+        "Subheading: 'WHERE STYLE MEETS EXCELLENCE' with staggered letter fades",
+        "Floating SVG silhouettes of artisan shears, straight razor, hair diffuser & botanical sprig",
+        "Action controls: 'EXPLORE EXPERIENCE' (gold primary button with hover beam) & 'SKIP INTRO' (subtle glass text button)"
+      ],
+      "exit_animation": "3D zoom + perspective rotation (scale: 1.15, rotateY: 8deg, opacity: 0) paired with horizontal card-split unveil transitioning seamlessly into the homepage"
+    },
+    "navbar": {
+      "name": "LuxuryNavbar",
+      "description": "Fixed header with transition from semi-transparent black to crystal glass on scroll (backdrop-blur-xl bg-[#080808]/85 border-b border-[#C6A46B]/20)",
+      "elements": [
+        "Brand wordmark 'SOMNATH' in Cormorant Garamond with small 'SALON & SPA' subscript",
+        "Desktop navigation links: Experience, Services, Philosophy, Gallery, Testimonials, Sanctuary",
+        "Replay Intro trigger icon/button ('Replay Cinematic')",
+        "Primary CTA: 'Book Appointment' button with metallic gold stroke and micro-shine",
+        "Mobile responsive drawer menu with glass backdrop"
+      ]
+    },
+    "hero_section": {
+      "name": "EditorialHero",
+      "layout": "Editorial split with high-contrast imagery, gold overline, asymmetric text container and floating metric badges",
+      "visuals": [
+        "Parallax background layering with curated salon luxury interior",
+        "Key stats: '14+ Master Stylists', '99.4% Client Acclaim', '15k+ Bespoke Transformations'",
+        "Direct dual CTAs: 'Reserve Your Ritual' and 'Explore Treatments'",
+        "Floating luxury badge: 'Haute Coiffure & Ayurvedic Spa'"
+      ]
+    },
+    "editorial_marquee": {
+      "name": "LivingTextureMarquee",
+      "description": "Slow, elegant drift marquee with massive spacing, serif glyphs, and divider stars",
+      "content": "HAUTE COIFFURE • AROMATHERAPY MASSAGE • BALAYAGE ATELIER • HOT STONE HARMONY • KERATIN INFUSION • FACIAL SCULPTING • BRIDAL OPULENCE • CELLULAR DETOX • "
+    },
+    "about_section": {
+      "name": "AboutSplitSection",
+      "layout": "Asymmetric editorial 12-column grid. Left: storytelling narrative, philosophy on beauty as sacred art. Right: stacked duotone imagery with gold frame offsets and founder signature"
+    },
+    "services_pricing": {
+      "name": "ServicesPricingSection",
+      "features": [
+        "Category tabs: 'All Rituals', 'Haute Hair & Styling', 'Deep Spa & Massage', 'Skincare & Facials', 'Gentlemen Grooming', 'Bridal & VIP'",
+        "Glassmorphism cards with `rgba(255,255,255,0.04)` fill, `1px solid rgba(198,164,107,0.25)` stroke and inner highlight",
+        "Service detail items include: duration (e.g. 90 Min), price tag in gold, benefits bullet points, and quick 'Book Service' trigger pre-filling appointment modal"
+      ]
+    },
+    "masonry_gallery": {
+      "name": "MasonryGalleryLightbox",
+      "layout": "Tetris-style staggered masonry with varying aspect ratios",
+      "interaction": "Click to open interactive high-res Lightbox modal with treatment story notes and next/prev controls"
+    },
+    "testimonials_section": {
+      "name": "ClientReviewsSection",
+      "elements": [
+        "Curated high-profile reviews with star ratings in gold",
+        "Click on review to view 'Full Experience Story' modal with before-and-after notes",
+        "Client title (e.g., Fashion Director, Architect, Wellness Advocate)"
+      ]
+    },
+    "booking_and_contact": {
+      "name": "AppointmentWhatsAppSection",
+      "features": [
+        "Interactive appointment booking form: Full Name, Phone, Email, Service Selection, Preferred Date/Time, Stylist Preference, Custom Notes",
+        "Instant 'Confirm via WhatsApp' trigger generating pre-formatted WhatsApp chat link with booking payload",
+        "Live Salon Info: Location map address, VIP valet parking note, Concierge phone, Operating hours (10:00 AM - 09:00 PM)"
+      ]
+    },
+    "footer": {
+      "name": "DarkLuxuryFooter",
+      "visuals": [
+        "Massive brand display signature in Cormorant Garamond ('SOMNATH')",
+        "Newsletter invite: 'The Somnath Gazette - Private invitations & seasonal rituals'",
+        "Social links, privacy terms, copyright 2026, and back-to-top smooth elevator scroll"
+      ]
+    }
+  },
+  "image_urls": {
+    "hero_banner": {
+      "url": "https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwzfHxkYXJrJTIwbHV4dXJ5JTIwc2Fsb24lMjBpbnRlcmlvcnxlbnwwfHx8fDE3OTYzODU0ODN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Luxurious salon chairs and styling stations under ambient golden lighting, ideal for hero section"
+    },
+    "hero_salon_arch": {
+      "url": "https://images.unsplash.com/photo-1788985375145-81da8cc731a2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHw0fHxkYXJrJTIwbHV4dXJ5JTIwc2Fsb24lMjBpbnRlcmlvcnxlbnwwfHx8fDE3OTYzODU0ODN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Salon chair in front of an arched mirror with glowing ambient lighting, ideal for About section feature"
+    },
+    "hair_styling_expert": {
+      "url": "https://images.unsplash.com/photo-1554519934-e32b1629d9ee?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBzYWxvbiUyMGhhaXJjdXQlMjBtb2RlbHxlbnwwfHx8fDE3OTYzODU0Nzl8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Lustrous blonde model hair showcase from behind, demonstrating high-end balayage & color finish"
+    },
+    "haircut_precision_shears": {
+      "url": "https://images.unsplash.com/photo-1657105052497-f996284ffff8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBzYWxvbiUyMGhhaXJjdXQlMjBtb2RlbHxlbnwwfHx8fDE3OTYzODU0Nzl8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Master artisan using precision shears and comb for bespoke styling haircut"
+    },
+    "gentlemen_styling": {
+      "url": "https://images.unsplash.com/photo-1567894340315-735d7c361db0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHw0fHxsdXh1cnklMjBzYWxvbiUyMGhhaXJjdXQlMjBtb2RlbHxlbnwwfHx8fDE3OTYzODU0Nzl8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Artisan barber styling haircut in upscale salon atmosphere"
+    },
+    "spa_massage_oil": {
+      "url": "https://images.unsplash.com/photo-1741522509438-a120c0bb5e88?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBzcGElMjBtYXNzYWdlJTIwcmVsYXhhdGlvbnxlbnwwfHx8fDE3OTYzODU0Nzl8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Holistic aromatherapy massage administered with essential botanical oils"
+    },
+    "spa_relaxation_therapy": {
+      "url": "https://images.unsplash.com/photo-1639162906614-0603b0ae95fd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBzcGElMjBtYXNzYWdlJTIwcmVsYXhhdGlvbnxlbnwwfHx8fDE3OTYzODU0Nzl8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Serene spa client receiving therapeutic back and shoulder relaxation"
+    },
+    "spa_hot_stone_ritual": {
+      "url": "https://images.unsplash.com/photo-1696841212541-449ca29397cc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBzcGElMjBtYXNzYWdlJTIwcmVsYXhhdGlvbnxlbnwwfHx8fDE3OTYzODU0Nzl8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Volcanic basalt hot stone ritual aligned across the spine for deep muscular rejuvenation"
+    },
+    "lounge_sanctuary": {
+      "url": "https://images.unsplash.com/photo-1617351165725-ec1c8ca2bf67?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwyfHxkYXJrJTIwbHV4dXJ5JTIwc2Fsb24lMjBpbnRlcmlvcnxlbnwwfHx8fDE3OTYzODU0ODN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Quiet luxury leather lounge and bespoke aromatic fragrance apothecary corner"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Load Google Fonts 'Cormorant Garamond' and 'Jost' in index.html or index.css.",
+    "Implement Lenis smooth scroll using a lightweight requestAnimationFrame hook or smooth scroll container to give weighted luxury motion.",
+    "Do NOT use pure #000000 for backgrounds; use #080808 and #121212 with subtle gold borders rgba(198,164,107,0.25).",
+    "Never use generic centered layouts or flat white text; use #F5F1E8 with #C6A46B accents.",
+    "Include data-testid on every interactive button, tab, card, input, and modal to ensure seamless automated testing.",
+    "Ensure the Cinematic Intro is immersive and can be skipped or re-triggered using the 'Replay Cinematic' button in the navbar.",
+    "WhatsApp appointment booking should automatically format client name, service, date, and stylist into an active wa.me link as well as display a confirmation toast with Sonner.",
+    "Use framer-motion for sliced letter reveals, card hover transforms, and lightbox fades."
+  ],
+  "testing_attributes": {
+    "intro_explore_btn": "data-testid=\"intro-explore-button\"",
+    "intro_skip_btn": "data-testid=\"intro-skip-button\"",
+    "nav_book_btn": "data-testid=\"nav-book-button\"",
+    "nav_replay_intro": "data-testid=\"nav-replay-intro-button\"",
+    "service_filter_tabs": "data-testid=\"service-category-tab\"",
+    "service_book_btn": "data-testid=\"service-card-book-button\"",
+    "gallery_item": "data-testid=\"gallery-masonry-item\"",
+    "lightbox_close": "data-testid=\"lightbox-close-button\"",
+    "booking_submit_btn": "data-testid=\"booking-submit-button\"",
+    "whatsapp_direct_btn": "data-testid=\"whatsapp-direct-button\""
+  }
+}
